@@ -4,7 +4,7 @@ puts 'Cleaning the DB...'
 Restaurant.destroy_all
 puts '...removed all the restaurants.'
 
-puts 'Creating restaurants...'
+puts 'Creating re staurants...'
 30.times do
   restaurant = Restaurant.new(
     name: Faker::Restaurant.name,
